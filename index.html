@@ -300,6 +300,18 @@
     .hero .btn{padding:16px 26px;font-size:14px}
   }
 </style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1190350193969547');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1190350193969547&ev=PageView&noscript=1"/></noscript>
+<!-- Fim Meta Pixel -->
 </head>
 <body>
 
@@ -645,6 +657,34 @@
   const lb=document.querySelector('.lb'), li=lb.querySelector('img');
   document.querySelectorAll('.print').forEach(b=>b.addEventListener('click',()=>{li.src=b.querySelector('img').src;li.alt=b.querySelector('img').alt;try{lb.showModal()}catch(e){lb.setAttribute('open','')}}));
   lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('lb-x'))lb.close()});
+}
+</script>
+<script>
+{
+  // Leva os parâmetros do anúncio (fbclid, UTMs, src, sck...) para o link do checkout da Kiwify
+  const q = new URLSearchParams(location.search);
+  if ([...q.keys()].length) {
+    document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(a => {
+      const u = new URL(a.href);
+      q.forEach((v, k) => { if (!u.searchParams.has(k)) u.searchParams.set(k, v); });
+      a.href = u.toString();
+    });
+  }
+}
+</script>
+<script>
+{
+  // Meta Pixel: ViewContent quando a pessoa chega no bloco de oferta (dispara uma vez)
+  const of = document.getElementById('oferta');
+  if (of && 'IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(es => {
+      if (es.some(e => e.isIntersecting)) {
+        if (window.fbq) fbq('track', 'ViewContent', {content_name: 'Gestante Ativa', value: 47, currency: 'BRL'});
+        obs.disconnect();
+      }
+    }, {threshold: 0.15});
+    obs.observe(of);
+  }
 }
 </script>
 </body>
