@@ -1,7 +1,11 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<!-- VTurb: otimização de carregamento -->
+<!-- ================================================================
+     VTURB (parte 1 de 2): CÓDIGO DE OTIMIZAÇÃO DO VÍDEO
+     Fica logo depois de <head>. Se trocar o vídeo na VTurb, cole aqui
+     o novo código de "otimização" que a VTurb fornece.
+     ================================================================ -->
 <script>!function(i,n){i._plt=i._plt||(n&&n.timeOrigin?n.timeOrigin+n.now():Date.now())}(window,performance);</script>
 <link rel="preload" href="https://scripts.converteai.net/4c0bd1e6-a4d9-4eb1-b9d2-5074b36e3d72/players/6b1c841a6bedefc90ed847cb/v4/player.js" as="script">
 <link rel="preload" href="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js" as="script">
@@ -310,7 +314,11 @@
     .hero .btn{padding:16px 26px;font-size:14px}
   }
 </style>
-<!-- Meta Pixel -->
+<!-- ================================================================
+     PIXEL DA META (FACEBOOK)
+     Para trocar o pixel, mude o número 1190350193969547 nas DUAS
+     linhas abaixo (no fbq('init'...) e no link do <noscript>).
+     ================================================================ -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
@@ -321,7 +329,7 @@ fbq('init', '1190350193969547');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1190350193969547&ev=PageView&noscript=1"/></noscript>
-<!-- Fim Meta Pixel -->
+<!-- ===================== FIM DO PIXEL DA META ===================== -->
 </head>
 <body>
 
@@ -337,18 +345,14 @@ fbq('track', 'PageView');
     <div class="phone-wrap">
       <div class="phone">
         <div class="phone-screen">
-          <!-- =====================================================
-               COLOQUE SEU VÍDEO AQUI
-               Apague o bloco <div class="video-placeholder">...</div>
-               abaixo e cole no lugar o código do seu vídeo.
-               Exemplo YouTube:
-               <!-- Vídeo VTurb -->
+          <!-- ============================================================
+               VTURB (parte 2 de 2): VÍDEO PRINCIPAL DO TOPO
+               Para trocar o vídeo, apague as 2 linhas abaixo
+               (<vturb-smartplayer ...> e <script ...>) e cole no lugar
+               o código do player que a VTurb fornece.
+               ============================================================ -->
           <vturb-smartplayer id="vid-6b1c841a6bedefc90ed847cb" style="display: block; margin: 0 auto; width: 100%;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 177.77777777777777% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer>
           <script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/4c0bd1e6-a4d9-4eb1-b9d2-5074b36e3d72/players/6b1c841a6bedefc90ed847cb/v4/player.js", s.async=!0,document.head.appendChild(s); </script>
-               Exemplo arquivo .mp4:
-               <video src="seu-video.mp4" controls playsinline></video>
-               ===================================================== -->
-          <iframe src="https://www.youtube.com/embed/6-BuHmHJVCo?rel=0&amp;modestbranding=1&amp;playsinline=1" title="Gestante Ativa" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </div>
     </div>
@@ -517,10 +521,10 @@ fbq('track', 'PageView');
 
     <div class="b-pill b-pill2">MAIS BÔNUS PARA VOCÊ</div>
     <div class="app-grid">
-        <div class="app-card"><img src="imagens/app-bebe.webp" alt="Seu bebê semana a semana" loading="lazy"><h4>Seu bebê semana a semana</h4><p>O tamanho, o peso e o que muda no bebê a cada semana.</p><div class="b-val">De <s>R$ 67</s> por <strong>grátis</strong></div></div>
-        <div class="app-card"><img src="imagens/app-agenda.webp" alt="Agenda de treinos" loading="lazy"><h4>Agenda de treinos</h4><p>Os seus dias de treino marcados no calendário, para saber o que fazer hoje.</p><div class="b-val">De <s>R$ 67</s> por <strong>grátis</strong></div></div>
-        <div class="app-card"><img src="imagens/app-contracoes.webp" alt="Contador de contrações" loading="lazy"><h4>Contador de contrações</h4><p>Para marcar o intervalo e a duração de cada contração.</p><div class="b-val">De <s>R$ 67</s> por <strong>grátis</strong></div></div>
-        <div class="app-card"><img src="imagens/app-parto.webp" alt="Meu parto" loading="lazy"><h4>Meu parto</h4><p>A lista da mala da maternidade, do enxoval e dos contatos do grande dia.</p><div class="b-val">De <s>R$ 67</s> por <strong>grátis</strong></div></div>
+        <div class="app-card"><img src="imagens/app-bebe.webp?v=2" alt="Seu bebê semana a semana" loading="lazy"><h4>Seu bebê semana a semana</h4><p>O tamanho, o peso e o que muda no bebê a cada semana.</p><div class="b-val">De <s>R$ 67</s> por <strong>grátis</strong></div></div>
+        <div class="app-card"><img src="imagens/app-agenda.webp?v=2" alt="Agenda de treinos" loading="lazy"><h4>Agenda de treinos</h4><p>Os seus dias de treino marcados no calendário, para saber o que fazer hoje.</p><div class="b-val">De <s>R$ 67</s> por <strong>grátis</strong></div></div>
+        <div class="app-card"><img src="imagens/app-contracoes.webp?v=2" alt="Contador de contrações" loading="lazy"><h4>Contador de contrações</h4><p>Para marcar o intervalo e a duração de cada contração.</p><div class="b-val">De <s>R$ 67</s> por <strong>grátis</strong></div></div>
+        <div class="app-card"><img src="imagens/app-parto.webp?v=2" alt="Meu parto" loading="lazy"><h4>Meu parto</h4><p>A lista da mala da maternidade, do enxoval e dos contatos do grande dia.</p><div class="b-val">De <s>R$ 67</s> por <strong>grátis</strong></div></div>
     </div>
   </div>
 </section>
@@ -531,23 +535,6 @@ fbq('track', 'PageView');
     <h2 class="sec-title">Mulheres que escolheram cuidar de si durante a gestação.</h2>
     <p class="lead">Confira o que dizem as alunas do Gestante Ativa.</p>
 
-    <div class="depo-grid" style="text-align:left">
-      <div class="dep">
-        <div class="stars">★★★★★</div>
-        <p>"As aulas me ajudaram muito com as dores nas costas. Me sinto muito mais disposta!"</p>
-        <div class="who"><img src="https://neumafisio.lovable.app/__l5e/assets-v1/87f1ea3b-6542-4d92-b405-2bbba5fc7801/depoimento-1.png" alt="Juliana M." loading="lazy"><div><strong>Juliana M.</strong><span>Gestante de 28 semanas</span></div></div>
-      </div>
-      <div class="dep">
-        <div class="stars">★★★★★</div>
-        <p>"Consigo fazer em casa, no meu horário. As explicações são claras e me passam segurança."</p>
-        <div class="who"><img src="https://neumafisio.lovable.app/__l5e/assets-v1/1d4a7d91-189b-4717-a542-ac143c8c4433/depoimento-2.png" alt="Fernanda L." loading="lazy"><div><strong>Fernanda L.</strong><span>Gestante de 32 semanas</span></div></div>
-      </div>
-      <div class="dep">
-        <div class="stars">★★★★★</div>
-        <p>"Cheguei no parto muito mais confiante e conectada com meu corpo. Recomendo demais!"</p>
-        <div class="who"><img src="https://neumafisio.lovable.app/__l5e/assets-v1/ad6b98a0-df22-4cda-a73c-e5ea198666a3/depoimento-3.png" alt="Camila R." loading="lazy"><div><strong>Camila R.</strong><span>Mãe do Theo</span></div></div>
-      </div>
-    </div>
     <p class="prints-t">Prints reais de alunas</p>
     <div class="prints">
       <button class="print" type="button"><img src="imagens/depo-1.webp" alt="Relato de aluna sobre dor lombar" loading="lazy"></button>
@@ -686,7 +673,7 @@ fbq('track', 'PageView');
 </script>
 <script>
 {
-  // Meta Pixel: ViewContent quando a pessoa chega no bloco de oferta (dispara uma vez)
+  // PIXEL DA META: evento ViewContent quando a pessoa chega no bloco de oferta (dispara uma vez)
   const of = document.getElementById('oferta');
   if (of && 'IntersectionObserver' in window) {
     const obs = new IntersectionObserver(es => {
