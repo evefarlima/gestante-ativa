@@ -47,9 +47,9 @@
   /* HERO */
   .hero{background:linear-gradient(180deg,#fdeef2 0%,var(--bg) 100%);padding:60px 0 36px}
   .hero .container{text-align:center;max-width:860px}
-  .hero h1{margin-bottom:22px}
+  .hero h1{margin-bottom:30px}
   .h1-main{display:block;font-size:72px;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
-  .h1-sub{display:block;text-wrap:balance;font-family:var(--sans);font-weight:500;font-size:22px;line-height:1.45;color:var(--fg);max-width:680px;margin:20px auto 0}
+  .h1-sub{display:block;text-wrap:balance;font-family:var(--sans);font-weight:500;font-size:22px;line-height:1.45;color:var(--fg);max-width:680px;margin:28px auto 0}
   .h1-sub em.hl{font-style:normal;font-weight:700;background:linear-gradient(transparent 62%,#fbd3df 62%);padding:0 2px}
   .topbar{background:linear-gradient(90deg,var(--primary),#f06b98);color:#fff;text-align:center;font-family:var(--sans);font-style:normal;font-weight:400;font-size:16px;padding:12px 20px;line-height:1.4}
   .hero p.lead{max-width:600px;margin:0 auto 40px}
@@ -92,6 +92,8 @@
   .dor{background:#fff;border:1px solid var(--border);border-radius:18px;padding:24px 18px;box-shadow:0 12px 30px -22px rgba(225,69,124,.5)}
   .dor-ic{width:48px;height:48px;border-radius:50%;background:var(--primary-soft);color:var(--primary);display:grid;place-items:center;margin:0 auto 14px}
   .dor-ic svg{width:22px;height:22px}
+  .dor-img{display:block;width:120px;height:120px;object-fit:cover;border-radius:50%;margin:0 auto 14px;border:3px solid #fff;box-shadow:0 0 0 2px var(--primary-soft)}
+  @media (max-width:900px){.dor-img{width:92px;height:92px;margin-bottom:10px}}
   .dor h3{font-family:var(--sans);font-size:16px;margin-bottom:6px}
   .dor p{font-size:14px;color:var(--muted);line-height:1.5}
   .dores{background:linear-gradient(180deg,var(--bg) 0%,#fde9ef 100%)}
@@ -294,15 +296,18 @@
   /* HERO NO CELULAR */
   @media (max-width:600px){
     .topbar{font-size:14px;padding:10px 16px}
-    .hero{padding:32px 0 20px}
+    .hero{padding:24px 0 24px;min-height:calc(100svh - var(--tb,62px));display:flex;flex-direction:column;justify-content:center}
     .h1-main{font-size:42px}
-    .h1-sub{font-size:17px;margin-top:14px}
-    .hero p.lead{font-size:15px;margin-bottom:16px}
-    .hero-mockup{width:112%;max-width:none;margin-left:-6%}
+    .h1-sub{font-size:17px;margin-top:22px}
+    .hero h1{margin-bottom:24px}
+    .hero p.lead{font-size:15px;margin-bottom:30px}
+    .hero-mockup{width:92%;max-width:none;margin-left:auto;margin-right:auto}
         .phone{width:min(76vw,290px);padding:8px;border-radius:34px;margin-bottom:28px}
     .phone-screen,.video-placeholder{border-radius:26px}
     .hero .btn{padding:16px 26px;font-size:14px}
   }
+  @media (max-width:900px) and (max-height:720px){.h1-main{font-size:36px}.h1-sub{font-size:16px;margin-top:16px}.hero h1{margin-bottom:16px}.hero p.lead{font-size:14px;margin-bottom:18px}.hero-mockup{width:80%}.hero-seta{margin-top:6px}}
+  .h1-sub em.sub-rosa{color:var(--fg);-webkit-text-fill-color:var(--fg);background:linear-gradient(transparent 62%,#fbd3df 62%);font-weight:700}
 </style>
 <!-- ================================================================
      PIXEL DA META (FACEBOOK)
@@ -324,12 +329,12 @@ fbq('track', 'PageView');
 <body>
 
 <!-- ========== FAIXA DO TOPO (pré-headline) ========== -->
-<div class="topbar">Para grávidas que sentem dor nas costas, na pelve ou para virar na cama</div>
+<div class="topbar" id="topbar">Para grávidas que sentem dor nas costas, na pelve ou para virar na cama</div>
 
 <!-- ========== HERO ========== -->
 <section class="hero">
   <div class="container">
-    <h1><span class="h1-main">Sua gravidez não precisa doer tanto.</span><span class="h1-sub">Descubra o passo a passo de uma fisioterapeuta para você <em class="hl">voltar a dormir, levantar e andar sem sofrer</em> até o parto</span></h1>
+    <h1><span class="h1-main">Sua gravidez não precisa doer tanto.</span><span class="h1-sub">Descubra o passo a passo de uma <em class="hl">fisioterapeuta</em> para você <em class="hl sub-rosa">voltar a dormir, levantar e andar sem sofrer</em> até o parto</span></h1>
     <p class="lead">Videoaulas com exercícios que aliviam a dor nas costas e na pelve, diminuem o inchaço e preparam seu corpo para o parto.</p>
 
     <img class="hero-mockup" src="imagens/mockup-produto.webp?v=3" alt="Gestante Ativa no notebook, tablet e celulares" width="1100" height="624">
@@ -342,10 +347,10 @@ fbq('track', 'PageView');
   <div class="container">
     <h2 class="sec-title">Você sente <em class="hl">alguma dessas dores?</em></h2>
     <div class="dores-grid">
-      <div class="dor"><div class="dor-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-2 3-2 6 0 9s2 6 0 9"/><path d="M8 7h8M8 12h8M8 17h8"/></svg></div><h3>Dor nas costas</h3><p>Aquela dor na lombar que piora no fim do dia.</p></div>
-      <div class="dor"><div class="dor-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="7"/><path d="M12 10v3"/><path d="M12 16h.01"/></svg></div><h3>Dor no pé da barriga</h3><p>A pontada e o peso embaixo da barriga ao levantar ou andar.</p></div>
-      <div class="dor"><div class="dor-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></div><h3>Dor na região íntima</h3><p>O incômodo na pelve que aparece ao virar na cama ou subir escada.</p></div>
-      <div class="dor"><div class="dor-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Dor no ciático</h3><p>A dor que desce pela perna e trava o passo.</p></div>
+      <div class="dor"><img class="dor-img" src="imagens/dor-costas.webp?v=1" alt="" width="520" height="520" loading="lazy"><h3>Dor nas costas</h3><p>Aquela dor na lombar que piora no fim do dia.</p></div>
+      <div class="dor"><img class="dor-img" src="imagens/dor-barriga.webp?v=1" alt="" width="520" height="520" loading="lazy"><h3>Dor no pé da barriga</h3><p>A pontada e o peso embaixo da barriga ao levantar ou andar.</p></div>
+      <div class="dor"><img class="dor-img" src="imagens/dor-intima.webp?v=1" alt="" width="520" height="520" loading="lazy"><h3>Dor na região íntima</h3><p>O incômodo na pelve que aparece ao virar na cama ou subir escada.</p></div>
+      <div class="dor"><img class="dor-img" src="imagens/dor-ciatico.webp?v=1" alt="" width="520" height="520" loading="lazy"><h3>Dor no ciático</h3><p>A dor que desce pela perna e trava o passo.</p></div>
     </div>
     <div class="ponte">
       <p class="ponte-t">Você não precisa <em class="hl">aguentar até o parto.</em></p>
@@ -659,5 +664,6 @@ fbq('track', 'PageView');
   }
 }
 </script>
+<script>/* mede a faixa do topo para o primeiro bloco ocupar exatamente a primeira tela no celular */(function(){var t=document.getElementById("topbar");function f(){document.documentElement.style.setProperty("--tb",t.offsetHeight+"px")}f();addEventListener("resize",f)})();</script>
 </body>
 </html>
